@@ -16,7 +16,7 @@ import { ModeloIA } from "./ia";
  * speech_recognition usa por padrão (recognize_google), ou seja, a mesma do Python.
  * Não precisa de conta nem de chave configurada pelo usuário.
  */
-const CHAVE_GOOGLE_STT = "AIzaSyBOti4mM-6x9WDnZIjIeyEU21OpBXqWBgw";
+const CHAVE_GOOGLE_STT = "A";
 
 const TAXA_ALVO = 16_000;   // taxa usada no WAV enviado ao Gemini
 const BLOCO = 4096;         // amostras por bloco do processador de áudio
